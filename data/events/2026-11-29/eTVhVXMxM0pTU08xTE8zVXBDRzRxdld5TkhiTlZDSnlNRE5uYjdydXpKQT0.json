@@ -1,0 +1,17 @@
+{
+  "messageId": "y5aUs13JSSO1LO3UpCG4qvWyNHbNVCJyMDNnb7ruzJA=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-11-29T23:13:28.005541936Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319716792821",
+    "broadcaster_user_id": "412389695",
+    "broadcaster_user_login": "behttah",
+    "broadcaster_user_name": "behttah",
+    "type": "live",
+    "started_at": "2026-11-29T23:13:14Z"
+  },
+  "subscriptionId": "114f5bdd-af2c-44d4-b37e-4bf0aa9ac12e"
+}
