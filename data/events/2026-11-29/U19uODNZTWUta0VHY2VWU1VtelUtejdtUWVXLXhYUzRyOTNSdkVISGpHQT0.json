@@ -1,0 +1,17 @@
+{
+  "messageId": "S_n83YMe-kEGceVSUmzU-z7mQeW-xXS4r93RvEHHjGA=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-11-29T23:25:26.102042777Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319716922101",
+    "broadcaster_user_id": "142716844",
+    "broadcaster_user_login": "heyjessh",
+    "broadcaster_user_name": "heyjessh",
+    "type": "live",
+    "started_at": "2026-11-29T23:25:09Z"
+  },
+  "subscriptionId": "c9bf9e94-b226-49c5-bf5c-cce061a13560"
+}
