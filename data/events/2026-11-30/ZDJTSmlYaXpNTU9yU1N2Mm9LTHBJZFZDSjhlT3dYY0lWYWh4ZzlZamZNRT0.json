@@ -1,0 +1,15 @@
+{
+  "messageId": "d2SJiXizMMOrSSv2oKLpIdVCJ8eOwXcIVahxg9YjfME=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-11-30T23:27:57.276895037Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319788121076",
+    "broadcaster_user_id": "480299732",
+    "broadcaster_user_login": "onoox_",
+    "broadcaster_user_name": "onoox_"
+  },
+  "subscriptionId": "64a980fd-2514-4154-b185-4f468e068a91"
+}
