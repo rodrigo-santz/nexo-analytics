@@ -1,0 +1,15 @@
+{
+  "messageId": "hKuAEMGUJqCTCX4zeGKUSZ_65ah-Vb7wF5XZYFYtAbo=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-11-30T03:45:34.899271663Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319716792821",
+    "broadcaster_user_id": "412389695",
+    "broadcaster_user_login": "behttah",
+    "broadcaster_user_name": "behttah"
+  },
+  "subscriptionId": "c0323940-9737-43a5-818d-a466dc3bdd46"
+}
