@@ -1,0 +1,18 @@
+{
+  "messageId": "GzPVmLAIcuE4ixcBIOEojSV4mm0EFFmPflPXjb9J03U=",
+  "messageType": "notification",
+  "subscriptionType": "channel.raid",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-01T04:26:39.170453112Z",
+  "source": "eventsub",
+  "event": {
+    "from_broadcaster_user_id": "570132958",
+    "from_broadcaster_user_login": "hecazinha",
+    "from_broadcaster_user_name": "hecazinha",
+    "to_broadcaster_user_id": "196634248",
+    "to_broadcaster_user_login": "linnostv",
+    "to_broadcaster_user_name": "LinnosTV",
+    "viewers": 11
+  },
+  "subscriptionId": "22f55caf-997e-497f-a03d-25f47bc4ee13"
+}
