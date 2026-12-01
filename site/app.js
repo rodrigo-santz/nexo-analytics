@@ -115,7 +115,7 @@ function periodLabel(){
 function audienceMetrics(records=filteredRecords()){
   const confirmedRaids=records.filter(r=>r.status==='raid_nexo'||r.status==='raid_externa'),confirmedNoRaids=records.filter(r=>r.status==='sem_raid');
   const audienceValue=(value)=>value==null||value===''||!Number.isFinite(Number(value))||Number(value)<0?null:Number(value);
-  const sum=(items,read)=>items.every(r=>audienceValue(read(r))!=null)?items.reduce((total,r)=>total+audienceValue(read(r)),0):null;
+  const sum=(items,read)=>items.reduce((total,r)=>total+(audienceValue(read(r))??0),0);
   const used=sum(confirmedRaids,r=>r.raid?.viewers),wasted=sum(confirmedNoRaids,r=>r.viewersAtEnd),total=confirmedRaids.length+confirmedNoRaids.length&&used!=null&&wasted!=null?used+wasted:null;
   return {total,used,wasted};
 }

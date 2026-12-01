@@ -90,7 +90,10 @@ export function buildDashboard(events,names,health,now=new Date().toISOString(),
   const confirmedRaids=sessions.filter(s=>s.status==='raid_nexo'||s.status==='raid_externa');
   const confirmedNoRaids=sessions.filter(s=>s.status==='sem_raid');
   const audienceValue=(value)=>value==null||value===''||!Number.isFinite(Number(value))||Number(value)<0?null:Number(value);
-  const sumAudience=(items,read)=>items.every(s=>audienceValue(read(s))!=null)?items.reduce((total,s)=>total+audienceValue(read(s)),0):null;
+  // A live can be confirmed even when Twitch did not report an audience
+  // value. Treat that missing value as zero so one `--` row does not erase
+  // the aggregate metrics. The history row still exposes the missing value.
+  const sumAudience=(items,read)=>items.reduce((total,s)=>total+(audienceValue(read(s))??0),0);
   const viewsAproveitadas=sumAudience(confirmedRaids,s=>s.raid?.viewers);
   const viewsDesperdicadas=sumAudience(confirmedNoRaids,s=>s.viewersAtEnd);
   const confirmedAudience=[...confirmedRaids,...confirmedNoRaids];
