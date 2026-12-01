@@ -1,0 +1,13 @@
+{
+  "messageId": "watchdog-319647705846-stream.online",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "receivedAt": "2026-12-01T22:30:54Z",
+  "source": "watchdog",
+  "event": {
+    "id": "319647705846",
+    "broadcaster_user_id": "1037945154",
+    "broadcaster_user_login": "suukyee",
+    "started_at": "2026-12-01T22:30:54Z"
+  }
+}
