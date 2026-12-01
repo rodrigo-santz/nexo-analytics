@@ -76,6 +76,7 @@ export function buildDashboard(events,names,health,now=new Date().toISOString(),
     const review=manualReviews.filter(r=>r&&String(r.streamId||r.id)===String(s.streamId||s.id)).sort((a,b)=>iso(a.changedAt)-iso(b.changedAt)).at(-1);
     if(review){s.manualReview={...review};if(review.conclusion)s.status=review.conclusion;if(review.action==='review')s.reviewRequired=true}
     s.inconclusiveReason=s.status==='inconclusiva'?(s.raid&&!s.raid.destinationKnown?'Destino da raid não foi identificado':!s.startTimeKnown?'Horário de início da transmissão não foi informado':!s.endedAt?'Encerramento não foi confirmado':liveGaps[0]?.reason||closingGaps[0]?.reason||'Não há verificação válida após o encerramento'):null;
+    if(s.endedAt&&!s.raid)s.audienceStatus=Number.isFinite(Number(s.viewersAtEnd))?'measured':'missing';
     s.reassessmentAt=s.endedAt?new Date(end+GRACE_MS).toISOString():null;
   }
   const chatterSnapshots=sorted.filter(x=>x.subscriptionType==='chatters.snapshot');
@@ -90,15 +91,14 @@ export function buildDashboard(events,names,health,now=new Date().toISOString(),
   const confirmedRaids=sessions.filter(s=>s.status==='raid_nexo'||s.status==='raid_externa');
   const confirmedNoRaids=sessions.filter(s=>s.status==='sem_raid');
   const audienceValue=(value)=>value==null||value===''||!Number.isFinite(Number(value))||Number(value)<0?null:Number(value);
-  // A live can be confirmed even when Twitch did not report an audience
-  // value. Treat that missing value as zero so one `--` row does not erase
-  // the aggregate metrics. The history row still exposes the missing value.
-  const sumAudience=(items,read)=>items.reduce((total,s)=>total+(audienceValue(read(s))??0),0);
-  const viewsAproveitadas=sumAudience(confirmedRaids,s=>s.raid?.viewers);
-  const viewsDesperdicadas=sumAudience(confirmedNoRaids,s=>s.viewersAtEnd);
+  const summarizeAudience=(items,read)=>{const values=items.map(read).map(audienceValue),known=values.filter(v=>v!=null);return {value:known.length?known.reduce((total,v)=>total+v,0):items.length?null:0,known:known.length,total:items.length,complete:known.length===items.length};};
+  const usedAudience=summarizeAudience(confirmedRaids,s=>s.raid?.viewers);
+  const wastedAudience=summarizeAudience(confirmedNoRaids,s=>s.viewersAtEnd);
+  const viewsAproveitadas=usedAudience.value;
+  const viewsDesperdicadas=wastedAudience.value;
   const confirmedAudience=[...confirmedRaids,...confirmedNoRaids];
-  const viewsTotais=confirmedAudience.length&&viewsAproveitadas!=null&&viewsDesperdicadas!=null?viewsAproveitadas+viewsDesperdicadas:null;
-  const overview={lives:sessions.length,raids:sessions.filter(s=>s.raid).length,nexo:sessions.filter(s=>s.status==='raid_nexo').length,externas:sessions.filter(s=>s.status==='raid_externa').length,semRaid:sessions.filter(s=>s.status==='sem_raid').length,inconclusivas:sessions.filter(s=>s.status==='inconclusiva').length,liveAgora:sessions.filter(s=>s.status==='live').length,coverageComplete:sessions.filter(s=>s.coverageStatus==='complete').length,coveragePartial:sessions.filter(s=>s.coverageStatus==='partial').length,coverageFailure:sessions.filter(s=>s.coverageStatus==='failure').length,viewsTotais,viewsAproveitadas,viewsDesperdicadas};
+  const viewsTotais=usedAudience.known+wastedAudience.known?(viewsAproveitadas||0)+(viewsDesperdicadas||0):null;
+  const overview={lives:sessions.length,raids:sessions.filter(s=>s.raid).length,nexo:sessions.filter(s=>s.status==='raid_nexo').length,externas:sessions.filter(s=>s.status==='raid_externa').length,semRaid:sessions.filter(s=>s.status==='sem_raid').length,inconclusivas:sessions.filter(s=>s.status==='inconclusiva').length,liveAgora:sessions.filter(s=>s.status==='live').length,coverageComplete:sessions.filter(s=>s.coverageStatus==='complete').length,coveragePartial:sessions.filter(s=>s.coverageStatus==='partial').length,coverageFailure:sessions.filter(s=>s.coverageStatus==='failure').length,viewsTotais,viewsAproveitadas,viewsDesperdicadas,audienceCoverage:{total:confirmedAudience.length,known:usedAudience.known+wastedAudience.known,complete:usedAudience.complete&&wastedAudience.complete,used:usedAudience,wasted:wastedAudience}};
   const streamers=names.map(n=>{const l=login(n),a=sessions.filter(s=>s.login===l),watchedLives=sessions.filter(s=>s.appearedViewers?.includes(l)).map(s=>({id:s.id,login:s.login,startedAt:s.startedAt,endedAt:s.endedAt,status:s.status}));return {login:l,active:activeMembers.has(l),profileImageUrl:profiles[l]?.profileImageUrl||null,live:a.some(s=>s.status==='live'),lives:a.length,raids:a.filter(s=>s.raid).length,nexo:a.filter(s=>s.status==='raid_nexo').length,externas:a.filter(s=>s.status==='raid_externa').length,semRaid:a.filter(s=>s.status==='sem_raid').length,inconclusivas:a.filter(s=>s.status==='inconclusiva').length,watchedLives}});
   const daily=new Map();for(const s of sessions){const d=(s.startedAt||s.endedAt||now).slice(0,10);if(!daily.has(d))daily.set(d,{date:d,lives:0,raids:0});daily.get(d).lives++;if(s.raid)daily.get(d).raids++}
   const recent=sessions.map(({userId,sourceStart,sourceEnd,streamId,...s})=>s).sort((a,b)=>iso(b.endedAt||b.startedAt||now)-iso(a.endedAt||a.startedAt||now));

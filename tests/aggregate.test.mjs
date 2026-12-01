@@ -83,7 +83,12 @@ test('Métricas de audiência usam somente resultados confirmados',()=>{
 });
 test('Audiência ausente em uma live não invalida o agregado',()=>{
   const data=buildDashboard([online('sem','2026-11-22T18:00:00Z'),offline('sem','2026-11-22T20:00:00Z')],members,good,now);
-  assert.equal(data.overview.viewsDesperdicadas,0);assert.equal(data.overview.viewsTotais,0);
+  assert.equal(data.overview.viewsDesperdicadas,null);assert.equal(data.overview.viewsTotais,null);
+});
+test('Audiência parcial preserva o subtotal medido sem converter ausência em zero',()=>{
+  const health={...good,endedStreams:{raid:{endedAt:'2026-11-22T22:00:00Z',viewers:7}}};
+  const data=buildDashboard([online('sem','2026-11-22T16:00:00Z'),offline('sem','2026-11-22T18:00:00Z'),online('raid','2026-11-22T20:00:00Z'),raid('2026-11-22T21:59:00Z','dree_sp'),offline('raid','2026-11-22T22:00:00Z')],members,health,now);
+  assert.equal(data.overview.viewsAproveitadas,42);assert.equal(data.overview.viewsDesperdicadas,null);assert.equal(data.overview.viewsTotais,42);assert.equal(data.overview.audienceCoverage.complete,false);assert.equal(data.overview.audienceCoverage.known,1);
 });
 test('Lacuna durante live impede sem_raid',()=>{
   const health={...good,gaps:[{start:'2026-11-22T19:00:00Z',end:'2026-11-22T19:15:00Z',reason:'Falha no receptor'}]};
