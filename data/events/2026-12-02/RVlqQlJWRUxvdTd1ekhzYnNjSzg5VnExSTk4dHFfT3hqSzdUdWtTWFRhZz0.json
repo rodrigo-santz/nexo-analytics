@@ -1,0 +1,15 @@
+{
+  "messageId": "EYjBRVELou7uzHsbscK89Vq1I98tq_OxjK7TukSXTag=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-02T00:11:31.014287163Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319799363444",
+    "broadcaster_user_id": "594448048",
+    "broadcaster_user_login": "zells001",
+    "broadcaster_user_name": "zells001"
+  },
+  "subscriptionId": "aed81f8c-01de-422c-b96d-c6ac4d587b39"
+}
