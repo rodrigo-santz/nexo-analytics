@@ -1,0 +1,17 @@
+{
+  "messageId": "79ortlSyFBTi9JioJ-ovU8DYwhZvx69_iXUPGEE4Iy0=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-03T01:00:46.28902729Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319747779189",
+    "broadcaster_user_id": "594448048",
+    "broadcaster_user_login": "zells001",
+    "broadcaster_user_name": "zells001",
+    "type": "live",
+    "started_at": "2026-12-03T01:00:28Z"
+  },
+  "subscriptionId": "1ae39b53-01ed-46ee-8463-11576afef6c3"
+}
