@@ -1,0 +1,12 @@
+{
+  "messageId": "watchdog-319665468022-stream.offline",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "receivedAt": "2026-12-03T22:00:29.356Z",
+  "source": "watchdog",
+  "event": {
+    "id": "319665468022",
+    "broadcaster_user_id": "480299732",
+    "broadcaster_user_login": "onoox_"
+  }
+}
