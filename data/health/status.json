@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-04T13:10:18.920Z",
+  "lastCheckedAt": "2026-12-04T13:20:24.755Z",
   "issues": [],
   "gaps": [
     {
@@ -20,14 +20,14 @@
       "streamId": "319822907252",
       "startedAt": "2026-12-04T09:41:01Z",
       "login": "quindinhaa",
-      "viewerCount": 9
+      "viewerCount": 8
     }
   },
-  "lastSuccessfulAt": "2026-12-04T13:10:18.920Z",
+  "lastSuccessfulAt": "2026-12-04T13:20:24.755Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-04T13:10:18.920Z",
+    "checkedAt": "2026-12-04T13:20:24.755Z",
     "expected": 51,
     "active": 51,
     "missing": []
