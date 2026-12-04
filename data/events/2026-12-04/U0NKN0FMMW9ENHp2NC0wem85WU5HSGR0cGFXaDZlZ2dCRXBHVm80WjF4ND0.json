@@ -1,0 +1,17 @@
+{
+  "messageId": "SCJ7AL1oD4zv4-0zo9YNGHdtpaWh6eggBEpGVo4Z1x4=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-04T23:46:26.520519427Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319827735028",
+    "broadcaster_user_id": "480299732",
+    "broadcaster_user_login": "onoox_",
+    "broadcaster_user_name": "onoox_",
+    "type": "live",
+    "started_at": "2026-12-04T23:46:11Z"
+  },
+  "subscriptionId": "55af6a26-31ab-4c6d-bc5b-c4b18b7a523e"
+}
