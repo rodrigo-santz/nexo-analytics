@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-05T04:50:20.547Z",
+  "lastCheckedAt": "2026-12-05T05:00:25.389Z",
   "issues": [],
   "gaps": [
     {
@@ -20,7 +20,7 @@
       "streamId": "319828883572",
       "startedAt": "2026-12-05T01:49:50Z",
       "login": "nanbola",
-      "viewerCount": 5
+      "viewerCount": 4
     },
     "1010073953": {
       "streamId": "319772021365",
@@ -29,11 +29,11 @@
       "viewerCount": 6
     }
   },
-  "lastSuccessfulAt": "2026-12-05T04:50:20.547Z",
+  "lastSuccessfulAt": "2026-12-05T05:00:25.389Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-05T04:50:20.547Z",
+    "checkedAt": "2026-12-05T05:00:25.389Z",
     "expected": 51,
     "active": 51,
     "missing": []
