@@ -1,9 +1,9 @@
 {
   "status": "healthy",
-  "lastReconciledAt": "2026-12-05T03:20:19.397Z",
+  "lastReconciledAt": "2026-12-05T03:30:21.446Z",
   "issues": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-05T03:20:19.397Z",
+    "checkedAt": "2026-12-05T03:30:21.446Z",
     "configuredUsers": 17,
     "expected": 51,
     "active": 51,
