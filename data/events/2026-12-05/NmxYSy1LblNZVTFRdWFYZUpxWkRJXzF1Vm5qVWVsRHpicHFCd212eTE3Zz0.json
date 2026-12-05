@@ -1,0 +1,17 @@
+{
+  "messageId": "6lXK-KnSYU1QuaXeJqZDI_1uVnjUelDzbpqBwmvy17g=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-05T04:32:19.083527036Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319772021365",
+    "broadcaster_user_id": "1010073953",
+    "broadcaster_user_login": "byoki77",
+    "broadcaster_user_name": "byoki77",
+    "type": "live",
+    "started_at": "2026-12-05T04:32:02Z"
+  },
+  "subscriptionId": "35600c54-58f5-4d57-9949-76561bf656ee"
+}
