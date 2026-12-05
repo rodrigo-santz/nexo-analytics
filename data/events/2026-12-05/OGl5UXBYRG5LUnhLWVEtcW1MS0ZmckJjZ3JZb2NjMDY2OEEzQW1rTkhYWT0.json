@@ -1,0 +1,15 @@
+{
+  "messageId": "8iyQpXDnKRxKYQ-qmLKFfrBcgrYocc0668A3AmkNHXY=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-05T06:55:09.468289616Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319772021365",
+    "broadcaster_user_id": "1010073953",
+    "broadcaster_user_login": "byoki77",
+    "broadcaster_user_name": "byoki77"
+  },
+  "subscriptionId": "b5d77091-7791-40f4-8815-30b3a21cb86c"
+}
