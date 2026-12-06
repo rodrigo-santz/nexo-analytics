@@ -1,0 +1,17 @@
+{
+  "messageId": "k485uz4X-BDrqau7iIn29ake56tbZ4vea-OwthCKzds=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-06T01:28:46.482454273Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319782714869",
+    "broadcaster_user_id": "917061077",
+    "broadcaster_user_login": "galahadyy",
+    "broadcaster_user_name": "galahadyy",
+    "type": "live",
+    "started_at": "2026-12-06T01:28:26Z"
+  },
+  "subscriptionId": "266166a0-48cf-45d7-96ea-0c5b68532dc0"
+}
