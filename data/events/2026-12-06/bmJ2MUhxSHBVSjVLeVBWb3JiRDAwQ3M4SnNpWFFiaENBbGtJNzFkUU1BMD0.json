@@ -1,0 +1,17 @@
+{
+  "messageId": "nbv1HqHpUJ5KyPVorbD00Cs8JsiXQbhCAlkI71dQMA0=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-06T03:53:31.158082369Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319784393973",
+    "broadcaster_user_id": "187860127",
+    "broadcaster_user_login": "erick99z",
+    "broadcaster_user_name": "Erick99Z",
+    "type": "live",
+    "started_at": "2026-12-06T03:53:13Z"
+  },
+  "subscriptionId": "3c2f0ad9-f09e-4bd4-bccf-1bfd28a629f2"
+}
