@@ -1,0 +1,15 @@
+{
+  "messageId": "BjKshYSZ0ZZnIK81OasswKRbsuv5BaEK5wee56mAP7g=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-06T22:48:12.106381353Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319792177397",
+    "broadcaster_user_id": "570132958",
+    "broadcaster_user_login": "hecazinha",
+    "broadcaster_user_name": "hecazinha"
+  },
+  "subscriptionId": "0fc12c01-a0d8-47a3-8884-d1e48ac46be0"
+}
