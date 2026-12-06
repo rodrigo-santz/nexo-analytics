@@ -1,0 +1,15 @@
+{
+  "messageId": "W7A24UVdxNisdLfSNgtJtJnEBYHO0d2Vg-3IB3GXBiI=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-06T21:09:47.859376517Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319696226422",
+    "broadcaster_user_id": "526315840",
+    "broadcaster_user_login": "dree_sp",
+    "broadcaster_user_name": "dree_sp"
+  },
+  "subscriptionId": "bc92588e-5598-41f4-a559-fb57b35c303d"
+}
