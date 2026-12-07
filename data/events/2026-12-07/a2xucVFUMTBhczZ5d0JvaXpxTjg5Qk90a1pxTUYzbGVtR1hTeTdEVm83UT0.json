@@ -1,0 +1,15 @@
+{
+  "messageId": "klnqQT10as6ywBoizqN89BOtkZqMF3lemGXSy7DVo7Q=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-07T23:21:47.614643473Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319802244981",
+    "broadcaster_user_id": "917061077",
+    "broadcaster_user_login": "galahadyy",
+    "broadcaster_user_name": "galahadyy"
+  },
+  "subscriptionId": "34b41167-bea6-4a54-862e-117d12a29ccd"
+}
