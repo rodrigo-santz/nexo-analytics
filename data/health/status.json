@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-07T16:50:19.661Z",
+  "lastCheckedAt": "2026-12-07T17:00:32.225Z",
   "issues": [],
   "gaps": [
     {
@@ -23,10 +23,10 @@
   ],
   "activeStreams": {
     "485677113": {
-      "streamId": "319848899956",
-      "startedAt": "2026-12-07T16:47:28Z",
+      "streamId": "319848953204",
+      "startedAt": "2026-12-07T16:59:23Z",
       "login": "1skilo",
-      "viewerCount": 1
+      "viewerCount": 16
     },
     "1314842283": {
       "streamId": "319797230453",
@@ -35,11 +35,11 @@
       "viewerCount": 12
     }
   },
-  "lastSuccessfulAt": "2026-12-07T16:50:19.661Z",
+  "lastSuccessfulAt": "2026-12-07T17:00:32.225Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-07T16:50:19.661Z",
+    "checkedAt": "2026-12-07T17:00:32.225Z",
     "expected": 51,
     "active": 51,
     "missing": []
