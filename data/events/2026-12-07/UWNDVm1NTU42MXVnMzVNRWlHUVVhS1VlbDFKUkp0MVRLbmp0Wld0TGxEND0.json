@@ -1,0 +1,17 @@
+{
+  "messageId": "QcCVmMMN61ug35MEiGQUaKUel1JRJt1TKnjtZWtLlD4=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-07T16:59:40.382255429Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319848953204",
+    "broadcaster_user_id": "485677113",
+    "broadcaster_user_login": "1skilo",
+    "broadcaster_user_name": "1SkiLO",
+    "type": "live",
+    "started_at": "2026-12-07T16:59:23Z"
+  },
+  "subscriptionId": "b16e9e14-c373-4f00-9928-fe16d022d82e"
+}
