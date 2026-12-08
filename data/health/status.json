@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-08T00:30:27.944Z",
+  "lastCheckedAt": "2026-12-08T00:40:17.930Z",
   "issues": [],
   "gaps": [
     {
@@ -28,54 +28,42 @@
     }
   ],
   "activeStreams": {
-    "105627045": {
-      "streamId": "319702629366",
-      "startedAt": "2026-12-07T17:09:13Z",
-      "login": "bolosdomikael",
-      "viewerCount": 6
-    },
     "142716844": {
       "streamId": "319803062005",
       "startedAt": "2026-12-07T23:40:01Z",
       "login": "heyjessh",
-      "viewerCount": 11
+      "viewerCount": 14
     },
     "412389695": {
       "streamId": "319803366389",
       "startedAt": "2026-12-08T00:00:56Z",
       "login": "behttah",
-      "viewerCount": 3
+      "viewerCount": 6
     },
     "488741363": {
       "streamId": "319706537590",
       "startedAt": "2026-12-08T00:21:53Z",
       "login": "coldx68",
-      "viewerCount": 8
+      "viewerCount": 16
     },
     "502555870": {
       "streamId": "319851852148",
       "startedAt": "2026-12-07T23:23:44Z",
       "login": "nanbola",
-      "viewerCount": 8
-    },
-    "526315840": {
-      "streamId": "319848979060",
-      "startedAt": "2026-12-07T17:04:37Z",
-      "login": "dree_sp",
-      "viewerCount": 11
+      "viewerCount": 5
     },
     "1037945154": {
       "streamId": "319802654325",
       "startedAt": "2026-12-07T23:08:45Z",
       "login": "suukyee",
-      "viewerCount": 7
+      "viewerCount": 3
     }
   },
-  "lastSuccessfulAt": "2026-12-08T00:30:27.944Z",
+  "lastSuccessfulAt": "2026-12-08T00:40:17.930Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-08T00:30:27.944Z",
+    "checkedAt": "2026-12-08T00:40:17.930Z",
     "expected": 51,
     "active": 51,
     "missing": []
@@ -660,6 +648,14 @@
     "319850908148": {
       "endedAt": "2026-12-08T00:20:18.740Z",
       "viewers": 2
+    },
+    "319702629366": {
+      "endedAt": "2026-12-08T00:40:17.930Z",
+      "viewers": 6
+    },
+    "319848979060": {
+      "endedAt": "2026-12-08T00:40:17.930Z",
+      "viewers": 11
     }
   }
 }
