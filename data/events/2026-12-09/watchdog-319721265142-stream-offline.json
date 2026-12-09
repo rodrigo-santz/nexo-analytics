@@ -1,0 +1,12 @@
+{
+  "messageId": "watchdog-319721265142-stream.offline",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "receivedAt": "2026-12-09T19:10:22.691Z",
+  "source": "watchdog",
+  "event": {
+    "id": "319721265142",
+    "broadcaster_user_id": "526315840",
+    "broadcaster_user_login": "dree_sp"
+  }
+}
