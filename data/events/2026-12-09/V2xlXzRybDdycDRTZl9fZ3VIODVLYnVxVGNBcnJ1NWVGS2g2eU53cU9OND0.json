@@ -1,0 +1,15 @@
+{
+  "messageId": "Wle_4rl7rp4Sf__guH85KbuqTcArru5eFKh6yNwqON4=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-09T19:30:33.266461717Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319719310326",
+    "broadcaster_user_id": "1314842283",
+    "broadcaster_user_login": "quindinhaa",
+    "broadcaster_user_name": "quindinhaa"
+  },
+  "subscriptionId": "3956461c-0b9c-4f35-b29a-9ba6e6964258"
+}
