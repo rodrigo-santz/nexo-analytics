@@ -1,0 +1,17 @@
+{
+  "messageId": "pR-PrmoDcqi9MJ-A1j9ey73ba-PlWt3lHo2_k5zd8I8=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-10T14:27:13.577907801Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319875887092",
+    "broadcaster_user_id": "570132958",
+    "broadcaster_user_login": "hecazinha",
+    "broadcaster_user_name": "hecazinha",
+    "type": "live",
+    "started_at": "2026-12-10T14:26:55Z"
+  },
+  "subscriptionId": "c0d8d7a9-8380-4d8c-9ef6-7aa7fba62271"
+}
