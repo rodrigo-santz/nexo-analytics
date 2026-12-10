@@ -1,0 +1,17 @@
+{
+  "messageId": "G9Cpau3v5Ne8ua2h7i6KIiOXUyKUXTP5ibNdrVLSgUE=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-10T17:54:27.699161982Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319877028724",
+    "broadcaster_user_id": "105627045",
+    "broadcaster_user_login": "bolosdomikael",
+    "broadcaster_user_name": "bolosdomikael",
+    "type": "live",
+    "started_at": "2026-12-10T17:54:08Z"
+  },
+  "subscriptionId": "8cb8a806-df27-40a5-86e3-2614e8c4008d"
+}
