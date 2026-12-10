@@ -1,0 +1,18 @@
+{
+  "messageId": "mwjkBx9k5Blxo_Ef5wnh4yOIBuAjQzmUNB2--tCIG18=",
+  "messageType": "notification",
+  "subscriptionType": "channel.raid",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-10T04:44:36.268544054Z",
+  "source": "eventsub",
+  "event": {
+    "from_broadcaster_user_id": "594448048",
+    "from_broadcaster_user_login": "zells001",
+    "from_broadcaster_user_name": "zells001",
+    "to_broadcaster_user_id": "502555870",
+    "to_broadcaster_user_login": "nanbola",
+    "to_broadcaster_user_name": "nanbola",
+    "viewers": 4
+  },
+  "subscriptionId": "f1c0c572-3c6b-4e99-b8a4-52b5b515979f"
+}
