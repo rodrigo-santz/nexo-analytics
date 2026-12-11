@@ -1,0 +1,17 @@
+{
+  "messageId": "TjkeRdkJwjTri64Co2njLHjn3bi7yLXbnacv9w9Tag0=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-11T14:14:16.229355994Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319739383158",
+    "broadcaster_user_id": "526315840",
+    "broadcaster_user_login": "dree_sp",
+    "broadcaster_user_name": "dree_sp",
+    "type": "live",
+    "started_at": "2026-12-11T14:14:00Z"
+  },
+  "subscriptionId": "3f85a070-1f55-4335-9467-40431ce9bcf1"
+}
