@@ -1,0 +1,15 @@
+{
+  "messageId": "PT06nW03ynhEAt131y4qQ58cAlPSRDjidLeFCJ2jE6c=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-12T06:55:16.220725158Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319841697525",
+    "broadcaster_user_id": "187860127",
+    "broadcaster_user_login": "erick99z",
+    "broadcaster_user_name": "Erick99Z"
+  },
+  "subscriptionId": "8e968c1c-9031-4493-b42d-06f8193e884d"
+}
