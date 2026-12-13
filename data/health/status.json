@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-13T19:57:12.157Z",
+  "lastCheckedAt": "2026-12-13T20:02:07.043Z",
   "issues": [],
   "gaps": [
     {
@@ -44,35 +44,25 @@
       "streamId": "319859124085",
       "startedAt": "2026-12-13T18:25:51Z",
       "login": "bolosdomikael",
-      "viewerCount": 5
-    },
-    "142716844": {
-      "streamId": "319857746165",
-      "startedAt": "2026-12-13T15:10:37Z",
-      "login": "heyjessh",
-      "viewerCount": 11
+      "viewerCount": 10
     },
     "488741363": {
       "streamId": "319859739509",
       "startedAt": "2026-12-13T19:27:01Z",
       "login": "coldx68",
-      "viewerCount": 12
+      "viewerCount": 16
     }
   },
-  "lastSuccessfulAt": "2026-12-13T19:57:12.157Z",
+  "lastSuccessfulAt": "2026-12-13T20:02:07.043Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-13T19:57:12.157Z",
+    "checkedAt": "2026-12-13T20:02:07.043Z",
     "expected": 51,
     "active": 51,
     "missing": []
   },
   "endedStreams": {
-    "319555201782": {
-      "endedAt": "2026-11-23T21:20:22.463Z",
-      "viewers": 13
-    },
     "319643367669": {
       "endedAt": "2026-11-23T22:20:21.128Z",
       "viewers": 9
@@ -868,6 +858,10 @@
     "319758425334": {
       "endedAt": "2026-12-13T15:00:27.026Z",
       "viewers": 17
+    },
+    "319857746165": {
+      "endedAt": "2026-12-13T20:02:07.043Z",
+      "viewers": 11
     }
   }
 }
