@@ -1,0 +1,17 @@
+{
+  "messageId": "TPBmZWFtq2jbHtDmkXzmZsg7IQ44Lm2XDJpyYqcsW2Y=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-13T01:04:07.114390586Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319902219892",
+    "broadcaster_user_id": "526194121",
+    "broadcaster_user_login": "galiodejordan",
+    "broadcaster_user_name": "GaliodeJordan",
+    "type": "live",
+    "started_at": "2026-12-13T01:03:50Z"
+  },
+  "subscriptionId": "adab9ad8-5f1c-4339-8cff-2389b8dfb58b"
+}
