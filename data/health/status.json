@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-14T03:40:20.136Z",
+  "lastCheckedAt": "2026-12-14T03:50:25.911Z",
   "issues": [],
   "gaps": [
     {
@@ -39,28 +39,17 @@
       "reason": "Verificação periódica interrompida por mais de 20 minutos"
     }
   ],
-  "activeStreams": {
-    "526194121": {
-      "streamId": "319912484468",
-      "startedAt": "2026-12-14T00:40:14Z",
-      "login": "galiodejordan",
-      "viewerCount": 16
-    }
-  },
-  "lastSuccessfulAt": "2026-12-14T03:40:20.136Z",
+  "activeStreams": {},
+  "lastSuccessfulAt": "2026-12-14T03:50:25.911Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-14T03:40:20.136Z",
+    "checkedAt": "2026-12-14T03:50:25.911Z",
     "expected": 51,
     "active": 51,
     "missing": []
   },
   "endedStreams": {
-    "319563430518": {
-      "endedAt": "2026-11-24T01:30:25.520Z",
-      "viewers": 1
-    },
     "319560546166": {
       "endedAt": "2026-11-24T01:30:25.520Z",
       "viewers": 15
@@ -856,6 +845,10 @@
     "319762618998": {
       "endedAt": "2026-12-14T03:30:22.694Z",
       "viewers": 8
+    },
+    "319912484468": {
+      "endedAt": "2026-12-14T03:50:25.911Z",
+      "viewers": 16
     }
   }
 }
