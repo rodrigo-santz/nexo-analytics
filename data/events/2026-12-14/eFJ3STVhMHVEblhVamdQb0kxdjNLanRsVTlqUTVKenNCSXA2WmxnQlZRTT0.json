@@ -1,0 +1,17 @@
+{
+  "messageId": "xRwI5a0uDnXUjgPoI1v3KjtlU9jQ5JzsBIp6ZlgBVQM=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-14T15:24:41.790947237Z",
+  "source": "eventsub",
+  "event": {
+    "id": "316474780138",
+    "broadcaster_user_id": "502555870",
+    "broadcaster_user_login": "nanbola",
+    "broadcaster_user_name": "nanbola",
+    "type": "live",
+    "started_at": "2026-12-14T15:20:05Z"
+  },
+  "subscriptionId": "244392d6-5166-496f-bdd0-5bf1e67a3e04"
+}
