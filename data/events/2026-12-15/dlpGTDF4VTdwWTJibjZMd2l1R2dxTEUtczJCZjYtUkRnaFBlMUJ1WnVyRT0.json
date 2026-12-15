@@ -1,0 +1,15 @@
+{
+  "messageId": "vZFL1xU7pY2bn6LwiuGgqLE-s2Bf6-RDghPe1BuZurE=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-15T11:50:15.522877292Z",
+  "source": "eventsub",
+  "event": {
+    "id": "316429144936",
+    "broadcaster_user_id": "502555870",
+    "broadcaster_user_login": "nanbola",
+    "broadcaster_user_name": "nanbola"
+  },
+  "subscriptionId": "52bd0af7-2edd-40ce-a64c-e5183a91b22a"
+}
