@@ -1,0 +1,17 @@
+{
+  "messageId": "7kJvRugLgMciV50SeMxx7ltlc7c98Y4SV5_RRt3pJP0=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-15T23:34:19.085383431Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319880629109",
+    "broadcaster_user_id": "488741363",
+    "broadcaster_user_login": "coldx68",
+    "broadcaster_user_name": "coldx68",
+    "type": "live",
+    "started_at": "2026-12-15T23:34:06Z"
+  },
+  "subscriptionId": "4029fa46-0a14-4073-94ac-b44bdfcc895d"
+}
