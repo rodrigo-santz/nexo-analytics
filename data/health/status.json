@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-15T02:50:28.787Z",
+  "lastCheckedAt": "2026-12-15T03:00:28.864Z",
   "issues": [],
   "gaps": [
     {
@@ -44,25 +44,19 @@
       "streamId": "319919734644",
       "startedAt": "2026-12-14T22:13:22Z",
       "login": "bolosdomikael",
-      "viewerCount": 2
+      "viewerCount": 4
     },
     "142716844": {
       "streamId": "319871659125",
       "startedAt": "2026-12-15T00:06:02Z",
       "login": "heyjessh",
-      "viewerCount": 13
-    },
-    "412389695": {
-      "streamId": "319921595764",
-      "startedAt": "2026-12-15T00:54:58Z",
-      "login": "behttah",
       "viewerCount": 12
     },
     "416572822": {
       "streamId": "319872017141",
       "startedAt": "2026-12-15T00:29:21Z",
       "login": "santz_rj",
-      "viewerCount": 3
+      "viewerCount": 10
     },
     "488741363": {
       "streamId": "319920999924",
@@ -74,29 +68,25 @@
       "streamId": "319918635252",
       "startedAt": "2026-12-14T20:17:09Z",
       "login": "dree_sp",
-      "viewerCount": 6
+      "viewerCount": 3
     },
     "1037945154": {
       "streamId": "319771725558",
       "startedAt": "2026-12-14T22:37:42Z",
       "login": "suukyee",
-      "viewerCount": 8
+      "viewerCount": 7
     }
   },
-  "lastSuccessfulAt": "2026-12-15T02:50:28.787Z",
+  "lastSuccessfulAt": "2026-12-15T03:00:28.864Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-15T02:50:28.787Z",
+    "checkedAt": "2026-12-15T03:00:28.864Z",
     "expected": 51,
     "active": 51,
     "missing": []
   },
   "endedStreams": {
-    "319720883444": {
-      "endedAt": "2026-11-25T00:20:23.386Z",
-      "viewers": 4
-    },
     "319661132533": {
       "endedAt": "2026-11-25T00:20:23.386Z",
       "viewers": 12
@@ -891,6 +881,10 @@
     },
     "319917105140": {
       "endedAt": "2026-12-15T00:30:26.097Z",
+      "viewers": 12
+    },
+    "319921595764": {
+      "endedAt": "2026-12-15T03:00:28.864Z",
       "viewers": 12
     }
   }
