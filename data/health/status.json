@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-15T00:20:28.728Z",
+  "lastCheckedAt": "2026-12-15T00:30:26.097Z",
   "issues": [],
   "gaps": [
     {
@@ -44,53 +44,49 @@
       "streamId": "319919734644",
       "startedAt": "2026-12-14T22:13:22Z",
       "login": "bolosdomikael",
-      "viewerCount": 2
+      "viewerCount": 3
     },
     "142716844": {
       "streamId": "319871659125",
       "startedAt": "2026-12-15T00:06:02Z",
       "login": "heyjessh",
-      "viewerCount": 5
+      "viewerCount": 7
+    },
+    "416572822": {
+      "streamId": "319872017141",
+      "startedAt": "2026-12-15T00:29:21Z",
+      "login": "santz_rj",
+      "viewerCount": 0
     },
     "488741363": {
       "streamId": "319920999924",
       "startedAt": "2026-12-15T00:08:08Z",
       "login": "coldx68",
-      "viewerCount": 11
+      "viewerCount": 7
     },
     "526315840": {
       "streamId": "319918635252",
       "startedAt": "2026-12-14T20:17:09Z",
       "login": "dree_sp",
-      "viewerCount": 4
-    },
-    "570132958": {
-      "streamId": "319917105140",
-      "startedAt": "2026-12-14T16:47:37Z",
-      "login": "hecazinha",
-      "viewerCount": 12
+      "viewerCount": 6
     },
     "1037945154": {
       "streamId": "319771725558",
       "startedAt": "2026-12-14T22:37:42Z",
       "login": "suukyee",
-      "viewerCount": 5
+      "viewerCount": 7
     }
   },
-  "lastSuccessfulAt": "2026-12-15T00:20:28.728Z",
+  "lastSuccessfulAt": "2026-12-15T00:30:26.097Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-15T00:20:28.728Z",
+    "checkedAt": "2026-12-15T00:30:26.097Z",
     "expected": 51,
     "active": 51,
     "missing": []
   },
   "endedStreams": {
-    "319568775670": {
-      "endedAt": "2026-11-24T22:10:19.210Z",
-      "viewers": 31
-    },
     "319720883444": {
       "endedAt": "2026-11-25T00:20:23.386Z",
       "viewers": 4
@@ -886,6 +882,10 @@
     "319869661301": {
       "endedAt": "2026-12-15T00:10:18.682Z",
       "viewers": 1
+    },
+    "319917105140": {
+      "endedAt": "2026-12-15T00:30:26.097Z",
+      "viewers": 12
     }
   }
 }
