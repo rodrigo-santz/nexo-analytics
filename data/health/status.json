@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-15T05:30:22.530Z",
+  "lastCheckedAt": "2026-12-15T05:40:19.341Z",
   "issues": [],
   "gaps": [
     {
@@ -40,55 +40,35 @@
     }
   ],
   "activeStreams": {
-    "105627045": {
-      "streamId": "319919734644",
-      "startedAt": "2026-12-14T22:13:22Z",
-      "login": "bolosdomikael",
-      "viewerCount": 1
-    },
-    "142716844": {
-      "streamId": "319871659125",
-      "startedAt": "2026-12-15T00:06:02Z",
-      "login": "heyjessh",
-      "viewerCount": 12
-    },
     "416572822": {
       "streamId": "319872017141",
       "startedAt": "2026-12-15T00:29:21Z",
       "login": "santz_rj",
-      "viewerCount": 8
+      "viewerCount": 7
     },
     "488741363": {
       "streamId": "319920999924",
       "startedAt": "2026-12-15T00:08:08Z",
       "login": "coldx68",
-      "viewerCount": 4
+      "viewerCount": 6
     },
     "526315840": {
       "streamId": "319918635252",
       "startedAt": "2026-12-14T20:17:09Z",
       "login": "dree_sp",
-      "viewerCount": 6
+      "viewerCount": 9
     }
   },
-  "lastSuccessfulAt": "2026-12-15T05:30:22.530Z",
+  "lastSuccessfulAt": "2026-12-15T05:40:19.341Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-15T05:30:22.530Z",
+    "checkedAt": "2026-12-15T05:40:19.341Z",
     "expected": 51,
     "active": 51,
     "missing": []
   },
   "endedStreams": {
-    "319726885492": {
-      "endedAt": "2026-11-25T03:20:29.659Z",
-      "viewers": 16
-    },
-    "319727522676": {
-      "endedAt": "2026-11-25T04:40:19.758Z",
-      "viewers": 11
-    },
     "319661752949": {
       "endedAt": "2026-11-25T05:10:19.944Z",
       "viewers": 15
@@ -880,6 +860,14 @@
     "319771725558": {
       "endedAt": "2026-12-15T03:50:19.054Z",
       "viewers": 6
+    },
+    "319919734644": {
+      "endedAt": "2026-12-15T05:40:19.341Z",
+      "viewers": 1
+    },
+    "319871659125": {
+      "endedAt": "2026-12-15T05:40:19.341Z",
+      "viewers": 12
     }
   }
 }
