@@ -1,0 +1,12 @@
+{
+  "messageId": "watchdog-316429144936-stream.offline",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "receivedAt": "2026-12-15T11:50:26.836Z",
+  "source": "watchdog",
+  "event": {
+    "id": "316429144936",
+    "broadcaster_user_id": "502555870",
+    "broadcaster_user_login": "nanbola"
+  }
+}
