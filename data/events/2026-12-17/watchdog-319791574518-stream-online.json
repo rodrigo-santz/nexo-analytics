@@ -1,0 +1,13 @@
+{
+  "messageId": "watchdog-319791574518-stream.online",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "receivedAt": "2026-12-17T00:59:59Z",
+  "source": "watchdog",
+  "event": {
+    "id": "319791574518",
+    "broadcaster_user_id": "526315840",
+    "broadcaster_user_login": "dree_sp",
+    "started_at": "2026-12-17T00:59:59Z"
+  }
+}
