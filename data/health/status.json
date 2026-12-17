@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-17T01:20:26.308Z",
+  "lastCheckedAt": "2026-12-17T01:30:27.391Z",
   "issues": [],
   "gaps": [
     {
@@ -50,50 +50,50 @@
       "streamId": "319890906101",
       "startedAt": "2026-12-17T00:25:05Z",
       "login": "behttah",
-      "viewerCount": 13
+      "viewerCount": 11
     },
     "502555870": {
       "streamId": "315794308463",
       "startedAt": "2026-12-17T01:10:57Z",
       "login": "nanbola",
-      "viewerCount": 6
+      "viewerCount": 8
     },
     "526315840": {
       "streamId": "319791574518",
       "startedAt": "2026-12-17T00:59:59Z",
       "login": "dree_sp",
-      "viewerCount": 4
+      "viewerCount": 5
     },
     "570132958": {
       "streamId": "319891152501",
       "startedAt": "2026-12-17T00:47:31Z",
       "login": "hecazinha",
-      "viewerCount": 6
+      "viewerCount": 9
     },
     "594448048": {
       "streamId": "319889580021",
       "startedAt": "2026-12-16T22:30:34Z",
       "login": "zells001",
-      "viewerCount": 6
+      "viewerCount": 4
     },
     "917061077": {
       "streamId": "319940198900",
       "startedAt": "2026-12-17T01:19:14Z",
       "login": "galahadyy",
-      "viewerCount": 0
+      "viewerCount": 4
     },
     "1037945154": {
       "streamId": "319791794422",
       "startedAt": "2026-12-17T01:18:29Z",
       "login": "suukyee",
-      "viewerCount": 7
+      "viewerCount": 3
     }
   },
-  "lastSuccessfulAt": "2026-12-17T01:20:26.308Z",
+  "lastSuccessfulAt": "2026-12-17T01:30:27.391Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-17T01:20:26.308Z",
+    "checkedAt": "2026-12-17T01:30:27.391Z",
     "expected": 51,
     "active": 51,
     "missing": []
