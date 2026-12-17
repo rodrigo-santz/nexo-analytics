@@ -1,0 +1,17 @@
+{
+  "messageId": "bKjX4YSvWk380KAVoCO45fgpe0LMvofYWl69dzxv7m8=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-17T21:54:30.191540149Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319798179062",
+    "broadcaster_user_id": "416572822",
+    "broadcaster_user_login": "santz_rj",
+    "broadcaster_user_name": "santz_rj",
+    "type": "live",
+    "started_at": "2026-12-17T21:54:13Z"
+  },
+  "subscriptionId": "9ca57933-a222-4d56-bc6b-3bd864f6bca3"
+}
