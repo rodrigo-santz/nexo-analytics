@@ -1,0 +1,13 @@
+{
+  "messageId": "watchdog-319799087350-stream.online",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "receivedAt": "2026-12-17T23:09:52Z",
+  "source": "watchdog",
+  "event": {
+    "id": "319799087350",
+    "broadcaster_user_id": "480299732",
+    "broadcaster_user_login": "onoox_",
+    "started_at": "2026-12-17T23:09:52Z"
+  }
+}
