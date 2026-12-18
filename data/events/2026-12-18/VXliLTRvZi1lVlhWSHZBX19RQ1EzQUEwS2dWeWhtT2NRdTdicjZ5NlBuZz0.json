@@ -1,0 +1,17 @@
+{
+  "messageId": "Uyb-4of-eVXVHvA__QCQ3AA0KgVyhmOcQu7br6y6Png=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-18T09:45:48.258655748Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319951572596",
+    "broadcaster_user_id": "1314842283",
+    "broadcaster_user_login": "quindinhaa",
+    "broadcaster_user_name": "quindinhaa",
+    "type": "live",
+    "started_at": "2026-12-18T09:45:29Z"
+  },
+  "subscriptionId": "014dde3a-f301-4406-82fe-13e141104694"
+}
