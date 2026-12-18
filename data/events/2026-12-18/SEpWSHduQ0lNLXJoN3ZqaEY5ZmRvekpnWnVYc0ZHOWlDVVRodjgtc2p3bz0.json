@@ -1,0 +1,15 @@
+{
+  "messageId": "HJVHwnCIM-rh7vjhF9fdozJgZuXsFG9iCUThv8-sjwo=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-18T01:25:28.743572092Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319948715764",
+    "broadcaster_user_id": "1010073953",
+    "broadcaster_user_login": "byoki77",
+    "broadcaster_user_name": "byoki77"
+  },
+  "subscriptionId": "29ec8265-292c-4689-aca2-a4d6bf89bc82"
+}
