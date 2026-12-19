@@ -1,0 +1,15 @@
+{
+  "messageId": "oarDbszayLmIK47sBLfaoINU8uYiHkYzTKOasURW23w=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-19T08:16:08.846542316Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319809169270",
+    "broadcaster_user_id": "485677113",
+    "broadcaster_user_login": "1skilo",
+    "broadcaster_user_name": "1SkiLO"
+  },
+  "subscriptionId": "213555e1-a533-41f7-a245-e79c80e5518b"
+}
