@@ -1,0 +1,15 @@
+{
+  "messageId": "KhHC2aYuksecHmAXivUHgajydd0k-_xgn1vIZ_BBlus=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-19T05:19:28.84245054Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319955863540",
+    "broadcaster_user_id": "1037945154",
+    "broadcaster_user_login": "suukyee",
+    "broadcaster_user_name": "Suukyee"
+  },
+  "subscriptionId": "d5204424-ced6-4dec-9de3-6379d4da66e1"
+}
