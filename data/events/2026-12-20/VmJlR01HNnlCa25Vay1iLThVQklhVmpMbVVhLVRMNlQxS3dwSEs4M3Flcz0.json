@@ -1,0 +1,17 @@
+{
+  "messageId": "VbeGMG6yBknUk-b-8UBIaVjLmUa-TL6T1KwpHK83qes=",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-20T04:03:50.682302175Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319818463222",
+    "broadcaster_user_id": "1037945154",
+    "broadcaster_user_login": "suukyee",
+    "broadcaster_user_name": "Suukyee",
+    "type": "live",
+    "started_at": "2026-12-20T04:03:30Z"
+  },
+  "subscriptionId": "cd202b08-b58d-4208-ab5a-8ecf93a00923"
+}
