@@ -1,0 +1,12 @@
+{
+  "messageId": "watchdog-319815887990-stream.offline",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "receivedAt": "2026-12-20T06:20:44.137Z",
+  "source": "watchdog",
+  "event": {
+    "id": "319815887990",
+    "broadcaster_user_id": "142716844",
+    "broadcaster_user_login": "heyjessh"
+  }
+}
