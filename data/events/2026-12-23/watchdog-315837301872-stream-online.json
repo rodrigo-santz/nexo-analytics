@@ -1,0 +1,13 @@
+{
+  "messageId": "watchdog-315837301872-stream.online",
+  "messageType": "notification",
+  "subscriptionType": "stream.online",
+  "receivedAt": "2026-12-23T12:09:54Z",
+  "source": "watchdog",
+  "event": {
+    "id": "315837301872",
+    "broadcaster_user_id": "502555870",
+    "broadcaster_user_login": "nanbola",
+    "started_at": "2026-12-23T12:09:54Z"
+  }
+}
