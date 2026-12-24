@@ -1,0 +1,15 @@
+{
+  "messageId": "3LayRkD-ySSw3v2MNEfO-UxdHMtQcnOuNBkMvE80NGg=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-24T13:45:59.445220895Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319853541494",
+    "broadcaster_user_id": "105627045",
+    "broadcaster_user_login": "bolosdomikael",
+    "broadcaster_user_name": "bolosdomikael"
+  },
+  "subscriptionId": "8020226c-5278-43b3-a68a-89b53f5b0166"
+}
