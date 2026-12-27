@@ -1,0 +1,15 @@
+{
+  "messageId": "OL4XzbusqJZSmqHRAPqmWugsMXmlUiyqtP-DMKbmlPE=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-27T06:36:23.080221196Z",
+  "source": "eventsub",
+  "event": {
+    "id": "319973665909",
+    "broadcaster_user_id": "142716844",
+    "broadcaster_user_login": "heyjessh",
+    "broadcaster_user_name": "heyjessh"
+  },
+  "subscriptionId": "ac5de9c4-e50b-4828-8bb2-5133170d10ef"
+}
