@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-28T11:20:22.771Z",
+  "lastCheckedAt": "2026-12-28T11:30:29.333Z",
   "issues": [],
   "gaps": [
     {
@@ -59,11 +59,11 @@
       "viewerCount": 1
     }
   },
-  "lastSuccessfulAt": "2026-12-28T11:20:22.771Z",
+  "lastSuccessfulAt": "2026-12-28T11:30:29.333Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-28T11:20:22.771Z",
+    "checkedAt": "2026-12-28T11:30:29.333Z",
     "expected": 51,
     "active": 51,
     "missing": []
