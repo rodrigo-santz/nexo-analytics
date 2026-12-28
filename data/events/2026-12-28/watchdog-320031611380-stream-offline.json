@@ -1,0 +1,12 @@
+{
+  "messageId": "watchdog-320031611380-stream.offline",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "receivedAt": "2026-12-28T04:50:28.544Z",
+  "source": "watchdog",
+  "event": {
+    "id": "320031611380",
+    "broadcaster_user_id": "526194121",
+    "broadcaster_user_login": "galiodejordan"
+  }
+}
