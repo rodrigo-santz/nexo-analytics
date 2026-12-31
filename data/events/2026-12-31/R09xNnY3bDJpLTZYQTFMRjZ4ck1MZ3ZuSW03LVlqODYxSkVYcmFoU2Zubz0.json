@@ -1,0 +1,15 @@
+{
+  "messageId": "GOq6v7l2i-6XA1LF6xrMLgvnIm7-Yj861JEXrahSfno=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2026-12-31T02:02:20.533680144Z",
+  "source": "eventsub",
+  "event": {
+    "id": "320051382900",
+    "broadcaster_user_id": "416572822",
+    "broadcaster_user_login": "santz_rj",
+    "broadcaster_user_name": "santz_rj"
+  },
+  "subscriptionId": "f9ad2346-1ee0-4357-bf37-c5e3f40a2edb"
+}
