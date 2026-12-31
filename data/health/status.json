@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2026-12-31T08:50:25.511Z",
+  "lastCheckedAt": "2026-12-31T09:10:25.929Z",
   "issues": [],
   "gaps": [
     {
@@ -67,14 +67,20 @@
       "end": "2026-12-29T09:30:47.952Z",
       "kind": "monitoring",
       "reason": "Verificação periódica interrompida por mais de 20 minutos"
+    },
+    {
+      "start": "2026-12-31T08:50:25.511Z",
+      "end": "2026-12-31T09:10:25.929Z",
+      "kind": "monitoring",
+      "reason": "Verificação periódica interrompida por mais de 20 minutos"
     }
   ],
   "activeStreams": {},
-  "lastSuccessfulAt": "2026-12-31T08:50:25.511Z",
+  "lastSuccessfulAt": "2026-12-31T09:10:25.929Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2026-12-31T08:50:25.511Z",
+    "checkedAt": "2026-12-31T09:10:25.929Z",
     "expected": 51,
     "active": 51,
     "missing": []
