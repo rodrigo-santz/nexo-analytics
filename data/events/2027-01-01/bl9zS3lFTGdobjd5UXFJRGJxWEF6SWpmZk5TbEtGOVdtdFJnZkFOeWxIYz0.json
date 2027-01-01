@@ -1,0 +1,15 @@
+{
+  "messageId": "n_sKyELghn7yQqIDbqXAzIjffNSlKF9WmtRgfANylHc=",
+  "messageType": "notification",
+  "subscriptionType": "stream.offline",
+  "subscriptionStatus": "enabled",
+  "receivedAt": "2027-01-01T23:08:08.880857846Z",
+  "source": "eventsub",
+  "event": {
+    "id": "320019401717",
+    "broadcaster_user_id": "526194121",
+    "broadcaster_user_login": "galiodejordan",
+    "broadcaster_user_name": "GaliodeJordan"
+  },
+  "subscriptionId": "815687bf-7557-46ea-be6d-aaef54bad9a9"
+}
