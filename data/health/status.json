@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "lastCheckedAt": "2027-01-01T22:50:44.076Z",
+  "lastCheckedAt": "2027-01-01T23:00:48.513Z",
   "issues": [],
   "gaps": [
     {
@@ -80,14 +80,14 @@
       "streamId": "320019401717",
       "startedAt": "2027-01-01T22:49:10Z",
       "login": "galiodejordan",
-      "viewerCount": 5
+      "viewerCount": 11
     }
   },
-  "lastSuccessfulAt": "2027-01-01T22:50:44.076Z",
+  "lastSuccessfulAt": "2027-01-01T23:00:48.513Z",
   "connection": "online",
   "failures": [],
   "subscriptionHealth": {
-    "checkedAt": "2027-01-01T22:50:44.076Z",
+    "checkedAt": "2027-01-01T23:00:48.513Z",
     "expected": 51,
     "active": 51,
     "missing": []
